@@ -33,20 +33,36 @@ Here’s a quick guide on how to navigate and use this repository effectively:
 
 Here's a list of courses currently available in this repository:
 
-- [Artificial Intelligence Search Methods for Problem Solving](https://github.com/progiez/nptel-assignment-answers/wiki/Artificial-Intelligence-Search-Methods-for-Problem-Solving)
-- [Cloud Computing](https://github.com/progiez/nptel-assignment-answers/wiki/Cloud-Computing)
-- [Cyber Security and Privacy](https://github.com/progiez/nptel-assignment-answers/wiki/Cyber-Security-and-Privacy)
-- [Data Science for Engineers](https://github.com/progiez/nptel-assignment-answers/wiki/Data-Science-for-Engineers)
-- [Data Structure and Algorithms Using Java](https://github.com/progiez/nptel-assignment-answers/wiki/Data-Structure-and-Algorithms-Using-Java)
-- [Database Management System](https://github.com/progiez/nptel-assignment-answers/wiki/Database-Management-System)
-- [Deep Learning for Computer Vision](https://github.com/progiez/nptel-assignment-answers/wiki/Deep-Learning-for-Computer-Vision)
-- [Deep Learning IIT Ropar](https://github.com/progiez/nptel-assignment-answers/wiki/Deep-Learning-IIT-Ropar)
-- [Digital Circuits](https://github.com/progiez/nptel-assignment-answers/wiki/Digital-Circuits)
-- [Ethical Hacking](https://github.com/progiez/nptel-assignment-answers/wiki/Ethical-Hacking)
+- [Artificial Intelligence Search Methods for Problem Solving](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/artificial-intelligence-search-methods-for-problem-solving)
+- [Cloud Computing](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/cloud-computing)
+- [Computer Architecture](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/computer-architecture)
+- [Cyber Security and Privacy](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/cyber-security-and-privacy)
+- [Data Science for Engineers](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/data-science-for-engineers)
+- [Data Structure and Algorithms Using Java](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/data-structure-and-algorithms-using-java)
+- [Database Management System](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/database-management-system)
+- [Deep Learning for Computer Vision](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/deep-learning-for-computer-vision)
+- [Deep Learning IIT Ropar](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/deep-learning-iit-ropar)
+- [Digital Circuits](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/digital-circuits)
+- [Ethical Hacking](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/ethical-hacking)
+- [Introduction to Industry 4.0 and Industrial IoT](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/introduction-to-industry-4.0-and-industrial-iot)
+- [Introduction to Internet of Things](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/introduction-to-internet-of-things)
+- [Introduction to Machine Learning IIT KGP](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/introduction-to-machine-learning-iit-kgp)
+- [Introduction to Machine Learning](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/introduction-to-machine-learning)
+- [Introduction to Operating Systems](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/introduction-to-operating-systems)
+- [ML and Deep Learning Fundamentals and Applications](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/ml-and-deep-learning-fundamentals-and-applications)
+- [Problem Solving Through Programming in C](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/problem-solving-through-programming-in-c)
+- [Programming DSA Using Python](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/programming-dsa-using-python)
+- [Programming in Java](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/programming-in-java)
+- [Programming in Modern C](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/programming-in-modern-c)
+- [Python for Data Science](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/python-for-data-science)
+- [Soft Skill Development](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/soft-skill-development)
+- [Soft Skills](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/soft-skills)
+- [Software Engineering](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/software-engineering)
+- [Software Testing](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/software-testing)
+- [The Joy of Computation Using Python](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/the-joy-of-computation-using-python)
+- [Theory of Computation](https://github.com/progiez/nptel-assignmnet-answers/tree/2024/theory-of-computation)
 
-*...and many more!*
 
-For a full list, please visit our [Courses Overview](https://github.com/progiez/nptel-assignment-answers/wiki/Courses-Overview).
 
 ## Contributing
 
